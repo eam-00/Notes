@@ -28,6 +28,7 @@
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
+    -> Pechugas
 
 - Check Batt S8 & S10
 - Un-freeze pan
