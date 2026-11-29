@@ -51,7 +51,7 @@
 -> Cera Para Madera
 
 -> Clamp
--> Lijas
+
 -> Boleta Edea [x2]
 -> Boleta Edenor
 -> Boleta Naturgy
