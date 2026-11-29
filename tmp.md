@@ -50,7 +50,7 @@
 ```
 -> Cera Para Madera
 
--> Clamp
+
 
 -> Boleta Edea [x2]
 -> Boleta Edenor
