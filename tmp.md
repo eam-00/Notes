@@ -54,7 +54,7 @@
 
 -> Boleta Edea [x2]
 -> Boleta Edenor
--> Boleta Naturgy
+
 -> Cereales
 -> Pan Para Hamburguesas
 -> Galletitas Rumba
