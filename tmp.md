@@ -14,7 +14,7 @@
     - OpenBSD:
               - t43
               - x60
-- Armar compost
+
 - Cierre Timbuk2
 - Buscar:
          - Timbuk2: Fosforescente
