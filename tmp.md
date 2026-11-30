@@ -32,6 +32,7 @@
     -> Pechugas
     -> Bolsita con material para compost
     -> Lechuga
+    -> Pan Flauta
 
 - Check Batt S8 & S10
 - Un-freeze pan
