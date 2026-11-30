@@ -27,6 +27,7 @@
 ```
 - Print boleta
 - Algodon [?]
+- Flip colchon
 
     -> Guardar maderas
     -> Camara bicicleta
