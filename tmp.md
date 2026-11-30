@@ -52,7 +52,9 @@
 **SAB**:
 ```
 -> Cera Para Madera
-
+-> Esponja
+-> Clavos
+-> Cola de carpintero
 
 
 
