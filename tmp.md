@@ -26,6 +26,7 @@
 **LUN**:
 ```
 - Print boleta
+- Algodon [?]
 
     -> Guardar maderas
     -> Camara bicicleta
