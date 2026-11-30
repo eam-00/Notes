@@ -32,6 +32,7 @@
     -> Bolsas de compras
     -> Pechugas
     -> Bolsita con material para compost
+    -> Lechuga
 
 - Check Batt S8 & S10
 - Un-freeze pan
