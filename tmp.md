@@ -24,7 +24,7 @@
 ```
 - Print boleta
 
-- Flip colchon
+
 
     -> Guardar maderas
     -> Camara bicicleta
