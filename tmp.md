@@ -22,7 +22,7 @@
 ```
 **LUN**:
 ```
-- Print boleta
+
 
 
 
