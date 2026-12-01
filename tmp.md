@@ -23,7 +23,7 @@
 **LUN**:
 ```
 - Print boleta
-- Algodon [?]
+
 - Flip colchon
 
     -> Guardar maderas
