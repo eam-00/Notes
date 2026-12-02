@@ -31,7 +31,7 @@
     -> Bolsas de compras
 
 
-    -> Lechuga
+ 
 
     -> Queso De Maquina
 ```
