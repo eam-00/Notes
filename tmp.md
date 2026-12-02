@@ -30,7 +30,7 @@
     -> Camara bicicleta
     -> Bolsas de compras
 
-    -> Bolsita con material para compost
+
     -> Lechuga
     -> Pan Flauta
     -> Queso De Maquina
