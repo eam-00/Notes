@@ -32,7 +32,7 @@
 
 
     -> Lechuga
-    -> Pan Flauta
+
     -> Queso De Maquina
 ```
 **MAR**:
