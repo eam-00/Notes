@@ -29,7 +29,7 @@
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
-    -> Pechugas
+
     -> Bolsita con material para compost
     -> Lechuga
     -> Pan Flauta
