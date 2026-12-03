@@ -39,7 +39,7 @@
 ```
 
 
-- Check Batt S8 & S10
+
 
 
 
