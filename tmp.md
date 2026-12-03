@@ -4,7 +4,6 @@
     - MicroSD Motorola Moto g22
 ```
 
-
 ```
 - Updates:
     - OpenBSD:
