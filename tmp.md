@@ -7,7 +7,6 @@
 
 
 ```
-
 - Updates:
     - OpenBSD:
               - t43
