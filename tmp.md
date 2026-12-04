@@ -24,7 +24,7 @@
     - Laundry
 ```
 
-```
+
 **LUN**:
 ```
     -> Guardar maderas
