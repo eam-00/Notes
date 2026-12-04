@@ -32,6 +32,7 @@
     -> Bolsas de compras
 
 - y410p:
+        - add Batt
 
 ```
 **SAB**:
