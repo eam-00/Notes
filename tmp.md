@@ -30,6 +30,9 @@ VIE:
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
+
+- y410p:
+
 ```
 **SAB**:
 ```
