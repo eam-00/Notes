@@ -44,6 +44,7 @@
 -> 1 Leche
 -> Boleta paga de COS
 -> Boleta paga de Gas De La Costa CESOP
+-> 1 Espatula de plastico para dar vuelta los omelettes
 
 - Print MetroGas
 
