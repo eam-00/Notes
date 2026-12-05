@@ -42,6 +42,7 @@
 -> Pechugas
 -> 2 Latas De Champagne
 -> 1 Leche
+-> Boleta paga de COS
 
 - Print MetroGas
 
