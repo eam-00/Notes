@@ -13,6 +13,8 @@
     -> Camara bicicleta
     -> Bolsas de compras
 
+-> Pechugas
+
 - y410p:
         - add Batt
 - Updates:
