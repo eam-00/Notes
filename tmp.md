@@ -3,15 +3,7 @@
 ```
     - MicroSD Motorola Moto g22
 ```
-```
 
-
-
-
-
-
-
-```
 
 
 
