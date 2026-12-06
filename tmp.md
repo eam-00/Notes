@@ -24,7 +24,7 @@
 ```
 **SAB**:
 ```
--> Cera Para Madera
+
 
 -> Clavos
 -> Cola de carpintero
