@@ -48,7 +48,7 @@
 -> 1 Espatula de plastico para dar vuelta los omelettes
 
 - Print MetroGas
-
+- Cierre Timbuk2
 
 
 
