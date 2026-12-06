@@ -4,12 +4,7 @@
     - MicroSD Motorola Moto g22
 ```
 ```
-- Updates:
-    - OpenBSD:
-              - t43
-              - x60
-              - t60p
-              - t410-2
+
 
 - Cierre Timbuk2
 
