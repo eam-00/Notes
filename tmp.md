@@ -8,6 +8,7 @@
     - OpenBSD:
               - t43
               - x60
+              - t60p
 
 - Cierre Timbuk2
 - Buscar:
