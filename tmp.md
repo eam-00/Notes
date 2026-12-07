@@ -29,7 +29,7 @@
 ```
 
 
--> Clavos
+
 -> Cola de carpintero
 
 -> Refill Alcohol
