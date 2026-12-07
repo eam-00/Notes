@@ -14,6 +14,7 @@
     -> Bolsas de compras
 
 -> Pechugas
+-> Lechuga
 -> Espatula chica
 
 - y410p:
