@@ -31,7 +31,7 @@
 
 -> Clavos
 -> Cola de carpintero
--> Crocs
+
 -> Refill Alcohol
 -> Escuadra de Carpintero
 -> Set De Destornilladores
