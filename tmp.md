@@ -33,7 +33,7 @@
 -> Cola de carpintero
 
 -> Refill Alcohol
--> Escuadra de Carpintero
+
 -> Set De Destornilladores
 
 -> 2 Latas De Champagne
