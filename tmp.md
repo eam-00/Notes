@@ -14,6 +14,7 @@
     -> Bolsas de compras
 
 -> Pechugas
+-> Espatula chica
 
 - y410p:
         - add Batt
