@@ -43,7 +43,7 @@
 -> Boleta paga de Gas De La Costa CESOP
 
 
-- Print MetroGas
+
 - Cierre Timbuk2
 
 
