@@ -36,7 +36,7 @@
 
 -> Set De Destornilladores
 
--> 2 Latas De Champagne
+
 -> 1 Leche
 
 -> Boleta paga de Gas De La Costa CESOP
