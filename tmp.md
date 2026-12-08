@@ -30,12 +30,6 @@
 ```
 **SAB**:
 ```
-
-
-
-
-
-
 -> Set De Destornilladores
 -> Espatula Grande
 
