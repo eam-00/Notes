@@ -10,7 +10,6 @@
 **LUN**:
 ```
 - Refill Alcohol
-- Print MetroGas
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
