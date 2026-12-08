@@ -20,7 +20,7 @@
 -> Espatula chica
 
 - y410p:
-        - add Batt
+
 - Updates:
     - OpenBSD:
               - t43
