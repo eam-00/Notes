@@ -17,7 +17,7 @@
 
 
 -> Lechuga
--> Espatula chica
+
 
 - y410p:
 
