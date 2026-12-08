@@ -9,7 +9,6 @@
 
 **LUN**:
 ```
-- Refill Alcohol
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
