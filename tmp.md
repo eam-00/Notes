@@ -28,6 +28,7 @@
 ```
 - ATM
 - Print MetroGas
+- PagoFacil
 - M:
 
 
