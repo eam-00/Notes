@@ -22,7 +22,7 @@
 - Updates:
     - OpenBSD:
               - t43
-              - x60
+
 
               - t410-2
 ```
