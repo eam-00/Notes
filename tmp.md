@@ -22,8 +22,6 @@
 - Updates:
     - OpenBSD:
               - t43
-
-
               - t410-2
 ```
 
