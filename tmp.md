@@ -23,6 +23,7 @@
 ```
 **MIE**:
 ```
+- Pinto
 - ATM
 - Print MetroGas
 - PagoFacil
