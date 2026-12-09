@@ -26,7 +26,7 @@
               - t60p
               - t410-2
 ```
-**MAR**:
+
 ```
 - Print MetroGas
 - M:
