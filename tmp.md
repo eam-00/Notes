@@ -30,7 +30,7 @@
 ```
 - Print MetroGas
 - M:
-    -> Pechugas
+
     - Carre
 
 - Cierre Timbuk2
