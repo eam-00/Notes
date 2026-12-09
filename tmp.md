@@ -28,6 +28,10 @@
 - PagoFacil
 - M:
 
+- Updates:
+    - OpenBSD:
+              - t43
+              - t410-2
 
 
 - Cierre Timbuk2
