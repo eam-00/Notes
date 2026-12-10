@@ -34,7 +34,7 @@
               - t43
               - t410-2
 
-- LC
+
 - Cierre Timbuk2
 ```
 
