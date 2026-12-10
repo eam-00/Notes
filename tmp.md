@@ -20,7 +20,8 @@
 
 
 - M:
-    - Laundry
+    - Laundry:
+
 
 - Updates:
     - OpenBSD:
