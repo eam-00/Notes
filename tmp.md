@@ -25,7 +25,7 @@
 ```
 - Pinto
 - ATM
-- Print MetroGas
+
 - PagoFacil
 - M:
     - Tupper
