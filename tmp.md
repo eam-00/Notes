@@ -28,7 +28,7 @@
 
 
 - M:
-    - Tupper
+
 - Updates:
     - OpenBSD:
               - t43
