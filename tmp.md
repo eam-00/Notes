@@ -20,6 +20,7 @@ JUE:
 
 
 - M:
+    - Laundry
 
 - Updates:
     - OpenBSD:
