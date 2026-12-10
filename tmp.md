@@ -26,7 +26,7 @@
 - Pinto
 - ATM
 
-- PagoFacil
+
 - M:
     - Tupper
 - Updates:
