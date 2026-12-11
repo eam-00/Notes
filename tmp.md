@@ -21,7 +21,7 @@
 
 - M:
     - Laundry:
-              - Cover
+
 
 - Updates:
     - OpenBSD:
