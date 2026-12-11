@@ -43,6 +43,7 @@
 -> Leche
 -> Sargentos
 -> Pechugas
+-> Algodon
 
 - Papas
 
