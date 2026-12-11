@@ -20,8 +20,6 @@
 - M:
     - Funda Almohada
     - Tupper
-
-
 - Updates:
     - OpenBSD:
               - t43
