@@ -53,7 +53,7 @@ El Bocado:
           - 1/2 KG Muzarella
 
 Demilune:
-         - Pre-pizza Grande
+         - Pre-pizza Grande Redonda
          - Pan Choris
 
 
