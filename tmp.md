@@ -22,6 +22,8 @@
     - Tupper
     - Boletas pagas
     - Tuenti
+    <- Pechugas
+
 - Updates:
     - OpenBSD:
               - t43
