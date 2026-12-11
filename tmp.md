@@ -36,6 +36,7 @@
 -> Set De Destornilladores
 -> Espatula Grande
 -> Tupper
+-> Leche
 
 El Bocado:
           - 1/4 KG Jamon Cocido
