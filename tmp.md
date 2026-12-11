@@ -20,6 +20,7 @@
 - M:
     - Funda Almohada
     - Tupper
+    - Boletas pagas
 - Updates:
     - OpenBSD:
               - t43
