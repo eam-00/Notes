@@ -21,6 +21,7 @@
     - Funda Almohada
     - Tupper
     - Boletas pagas
+    - Tuenti
 - Updates:
     - OpenBSD:
               - t43
