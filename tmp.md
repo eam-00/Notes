@@ -42,6 +42,7 @@
 -> Tupper
 -> Leche
 -> Sargentos
+-> Pechugas
 
 - Papas
 
