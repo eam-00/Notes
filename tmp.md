@@ -23,6 +23,7 @@
     - Boletas pagas
     - Tuenti
     <- Pechugas
+    <- Chmpagne
 
 - Updates:
     - OpenBSD:
