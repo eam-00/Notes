@@ -19,7 +19,7 @@
 
 - M:
 
-    - Tupper
+
     - Boletas pagas
     - Tuenti
     <- Pechugas
