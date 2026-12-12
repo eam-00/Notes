@@ -21,7 +21,7 @@
 
 
 
-    - Tuenti
+
     <- Pechugas
     <- Chmpagne
     <- Algodon
