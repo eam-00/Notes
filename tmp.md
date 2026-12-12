@@ -27,7 +27,7 @@
     <- Algodon
 
 - Updates:
-    - OpenBSD:
+
 
 
 
