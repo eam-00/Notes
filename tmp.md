@@ -24,6 +24,7 @@
     - Tuenti
     <- Pechugas
     <- Chmpagne
+    <- Algodon
 
 - Updates:
     - OpenBSD:
