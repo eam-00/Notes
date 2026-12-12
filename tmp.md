@@ -20,7 +20,7 @@
 - M:
 
 
-    - Boletas pagas
+
     - Tuenti
     <- Pechugas
     <- Chmpagne
