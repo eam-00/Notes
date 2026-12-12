@@ -16,7 +16,7 @@
 **VIE**:
 ```
 - PFs
-- Pinto
+
 - M:
     - Funda Almohada
     - Tupper
