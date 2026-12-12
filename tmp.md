@@ -28,7 +28,7 @@
 
 - Updates:
     - OpenBSD:
-              - t43
+
 
 
 
