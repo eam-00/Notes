@@ -45,6 +45,7 @@
 -> Sargentos
 -> Pechugas
 -> Algodon
+-> Champagne
 
 Verduleria:
            - Papas
