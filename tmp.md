@@ -18,7 +18,7 @@
 - PFs
 
 - M:
-    - Funda Almohada
+
     - Tupper
     - Boletas pagas
     - Tuenti
