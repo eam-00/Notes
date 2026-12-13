@@ -7,6 +7,7 @@
 DOM:
 ```
 -> Pechugas
+-> Pan
 ```
 
 **LUN**:
