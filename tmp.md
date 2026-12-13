@@ -42,7 +42,7 @@
 **SAB**:
 ```
 -> Set De Destornilladores
--> Espatula Grande
+
 -> Tupper
 -> Leche
 -> Sargentos
