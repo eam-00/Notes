@@ -48,7 +48,7 @@
 
 
 -> Leche
--> Sargentos
+
 -> Pechugas
 -> Algodon
 -> Champagne
