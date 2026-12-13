@@ -4,7 +4,7 @@
     - MicroSD Motorola Moto g22
 ```
 
-DOM:
+**DOM**:
 ```
 -> Pechugas
 -> Pan
