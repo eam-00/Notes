@@ -43,7 +43,7 @@
 ```
 -> Set De Destornilladores
 
--> Tupper
+
 -> Leche
 -> Sargentos
 -> Pechugas
