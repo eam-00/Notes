@@ -28,7 +28,7 @@
 
 
 
-    <- Pechugas
+
     <- Chmpagne
     <- Algodon
 
