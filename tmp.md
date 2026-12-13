@@ -31,7 +31,7 @@
 
 
 -> Pechugas
--> Algodon
+
 -> Champagne
 
 Verduleria:
