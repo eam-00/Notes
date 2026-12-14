@@ -40,7 +40,7 @@
 
 El Bocado:
 
-          - 1/4 KG Queso De Maquina
+
           - 1/2 KG Muzarella
 
 Demilune:
