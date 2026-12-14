@@ -16,7 +16,7 @@
     -> Camara bicicleta
     -> Bolsas de compras
 
-- PF
+
 - Cumple Nikki
 - cp The Social Reckoning -> USB
 ```
