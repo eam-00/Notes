@@ -36,7 +36,7 @@
 
 
 Verduleria:
-           - Papas
+
 
 El Bocado:
           - 1/4 KG Jamon Cocido
