@@ -35,7 +35,7 @@
 
 
 
-Verduleria:
+
 
 
 El Bocado:
