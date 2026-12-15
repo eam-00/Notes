@@ -54,7 +54,7 @@ Demilune:
 
 
 
-- ChK termostato heladera
+
 ```
 
 **Semana Par**:
