@@ -20,7 +20,6 @@
     -> Bolsas de compras
 
 
-
 - cp The Social Reckoning -> USB
 ```
 
