@@ -17,7 +17,7 @@
     -> Bolsas de compras
 
 
-- Cumple Nikki
+
 - cp The Social Reckoning -> USB
 ```
 
