@@ -6,7 +6,7 @@
 **MAR**:
 ```
 - M:
-    -> Pechugas
+
     -> Laundry
 
 
