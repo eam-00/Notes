@@ -24,7 +24,7 @@
 -> Boleta de Tarjeta De Credito
 
 El Bocado:
-
+          - 1/4 J
 
 
 
