@@ -27,6 +27,7 @@
 -> Chorizos
 
 El Bocado:
+          - 1 Pollo
           - Pechugas de pollo
           - 1/4 Jamon
           - 1/4 Queso
