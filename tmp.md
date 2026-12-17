@@ -15,7 +15,7 @@
 ```
 **MAR**:
 ```
-- LC
+
 - cp The Social Reckoning -> USB
 ```
 
