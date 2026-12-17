@@ -25,6 +25,7 @@
 ```
 -> Set De Destornilladores
 -> Boleta de Tarjeta De Credito
+-> Chorizos
 
 El Bocado:
           - 1/4 J
