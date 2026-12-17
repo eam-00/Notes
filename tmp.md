@@ -28,6 +28,7 @@
 -> Chorizos
 
 El Bocado:
+          - Pechugas de pollo
           - 1/4 J
 
 
