@@ -27,7 +27,7 @@
 -> Chorizos
 
 El Bocado:
-          - 1 Pollo
+          - 1 Pollo - Abrir para parrilla - el mas grande que haya
           - Pechugas de pollo
           - 1/4 Jamon
           - 1/4 Queso
