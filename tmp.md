@@ -33,7 +33,7 @@ El Bocado:
           - 1/4 Queso
 
 Demilune:
-
+         - 1/4 KG pan
 
 
 
