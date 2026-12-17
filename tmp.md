@@ -16,7 +16,6 @@
 **MAR**:
 ```
 - LC
-- Saldos
 - cp The Social Reckoning -> USB
 ```
 
