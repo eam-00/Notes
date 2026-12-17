@@ -13,7 +13,7 @@
 
 
 ```
-**MAR**:
+
 ```
 
 - cp The Social Reckoning -> USB
