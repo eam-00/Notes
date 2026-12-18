@@ -6,7 +6,7 @@
 
 **VIE**:
 ```
-- PF
+
 - CB
 - Info Paro Lunes 21/12
 - cp The Social Reckoning -> USB
