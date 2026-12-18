@@ -42,6 +42,7 @@ El Bocado:
 
 Verduleria:
            - 1 KG Papas
+           - Lechuga
 
 - Print MetroGas
 - Cintas Para Clips
