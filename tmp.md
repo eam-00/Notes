@@ -13,6 +13,7 @@
 - cp TRRTs Du Jopur -> USB
 
 - M:
+    - Pechugas
 ```
 
 **LUN**:
