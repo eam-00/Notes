@@ -32,7 +32,7 @@
 -> Set De Destornilladores
 -> Boleta de Tarjeta De Credito
 -> Chorizos
--> Madera
+-> Madera [?]
 
 El Bocado:
           - 1 Pollo - Abrir para parrilla - el mas grande que haya - 2 KGs minimo
