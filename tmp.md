@@ -41,7 +41,7 @@ El Bocado:
           - 1/4 Queso
 
 Verduleria:
-
+           - 1 KG Papas
 
 - Print MetroGas
 - Cintas Para Clips
