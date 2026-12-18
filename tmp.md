@@ -4,7 +4,9 @@
     - MicroSD Motorola Moto g22
 ```
 
+```
 - cp The Social Reckoning -> USB
+```
 
 **LUN**:
 ```
