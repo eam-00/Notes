@@ -8,6 +8,7 @@
 ```
 - CB
 - cp The Social Reckoning -> USB
+- cp TRRTs Du Jopur -> USB
 ```
 
 **LUN**:
