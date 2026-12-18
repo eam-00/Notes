@@ -16,7 +16,7 @@
 
 ```
 
-- cp The Social Reckoning -> USB
+
 ```
 
 
