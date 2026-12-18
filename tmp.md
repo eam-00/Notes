@@ -4,6 +4,7 @@
     - MicroSD Motorola Moto g22
 ```
 
+**VIE**:
 ```
 - cp The Social Reckoning -> USB
 ```
