@@ -10,7 +10,7 @@
 
 - Info Paro Lunes 21/12
 
-- cp TRRTs Du Jopur -> USB
+
 
 - M:
     - Pechugas
