@@ -21,7 +21,7 @@
 ```
 - Info Paro Lunes 21/12
 - Off:
-
+      - x220i
 -> Set De Destornilladores
 -> Boleta de Tarjeta De Credito
 -> Chorizos
