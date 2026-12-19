@@ -23,6 +23,7 @@
 - Off:
       - x220i
       - m1330
+      - Motorola Moto G4 Plus
 -> Set De Destornilladores
 -> Boleta de Tarjeta De Credito
 -> Chorizos
