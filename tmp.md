@@ -34,6 +34,7 @@
 -> Chorizos
 -> Madera [?]
 -> Pechugas
+-> Provoleta
 
 El Bocado:
           - 1 Pollo - Abrir para parrilla - el mas grande que haya - 2 KGs minimo
