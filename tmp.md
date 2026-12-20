@@ -22,7 +22,7 @@
 ```
 - Info Paro Lunes 21/12
 - Off:
-      - x220i
+
 
       - Motorola Moto G4 Plus
 -> Set De Destornilladores
