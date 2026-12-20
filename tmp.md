@@ -28,7 +28,7 @@
 
 -> Set De Destornilladores
 
--> Chorizos
+
 -> Madera [?]
 
 
