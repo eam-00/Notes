@@ -41,9 +41,7 @@ El Bocado:
           - 1/4 Jamon
           - 1/4 Queso
 
-Verduleria:
-           - 1 KG Papas
-           - Lechuga
+
 
 
 
