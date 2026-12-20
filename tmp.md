@@ -4,10 +4,11 @@
     - MicroSD Motorola Moto g22
 ```
 
-DOM:
+**DOM**:
+```
 - Print MetroGas
 - Cintas Para Clips
-
+```
 **LUN**:
 ```
 - PF
