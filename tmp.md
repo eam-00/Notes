@@ -24,7 +24,7 @@
 - Off:
 
 
-      - Motorola Moto G4 Plus
+
 -> Set De Destornilladores
 -> Boleta de Tarjeta De Credito
 -> Chorizos
