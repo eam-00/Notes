@@ -9,6 +9,7 @@
 **LUN**:
 ```
 - PF
+-> Pechugas
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
@@ -29,7 +30,7 @@
 -> Boleta de Tarjeta De Credito
 -> Chorizos
 -> Madera [?]
--> Pechugas
+
 -> Provoleta
 
 El Bocado:
