@@ -5,7 +5,8 @@
 ```
 
 DOM:
-
+- Print MetroGas
+- Cintas Para Clips
 
 **LUN**:
 ```
@@ -44,8 +45,7 @@ Verduleria:
            - 1 KG Papas
            - Lechuga
 
-- Print MetroGas
-- Cintas Para Clips
+
 
 
 
