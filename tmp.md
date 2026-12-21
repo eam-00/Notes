@@ -10,6 +10,7 @@
 - Info Paro Lunes 21/12
 - Cintas Para Clips
 - Foto repisa
+- Piedras michis
 -> Pechugas
     -> Guardar maderas
     -> Guardar esponja de metal
