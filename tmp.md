@@ -12,6 +12,7 @@
 - Foto repisa
 - Piedras michis
 -> Pechugas
+-> Queso en fetas
     -> Guardar maderas
     -> Guardar esponja de metal
     -> Camara bicicleta
