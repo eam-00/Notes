@@ -9,6 +9,7 @@
 - PF
 - Info Paro Lunes 21/12
 - Cintas Para Clips
+- Foto repisa    
 -> Pechugas
     -> Guardar maderas
     -> Guardar esponja de metal
