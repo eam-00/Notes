@@ -14,6 +14,7 @@
 -> Pechugas
 -> Queso en fetas
 -> Una porcion de pizza que sobro de la que hicimos con la pre-pizza
+-> Pava naranja
     -> Guardar maderas
     -> Guardar esponja de metal
     -> Camara bicicleta
