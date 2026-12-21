@@ -10,6 +10,7 @@
 - Cintas Para Clips
 -> Pechugas
     -> Guardar maderas
+    -> Guardar esponja de metal
     -> Camara bicicleta
     -> Bolsas de compras
 - Batt:
