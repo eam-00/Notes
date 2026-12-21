@@ -4,11 +4,6 @@
     - MicroSD Motorola Moto g22
 ```
 
-**DOM**:
-```
-
-
-```
 **LUN**:
 ```
 - PF
