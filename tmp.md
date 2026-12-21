@@ -7,6 +7,7 @@
 **LUN**:
 ```
 - PF
+- Info Paro Lunes 21/12
 - Cintas Para Clips
 -> Pechugas
     -> Guardar maderas
