@@ -14,7 +14,7 @@
 **LUN**:
 ```
 - PF
-- Info Paro Lunes 21/12
+
 - Cintas Para Clips
 - Foto repisa
 - Piedras michis
