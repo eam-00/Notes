@@ -18,7 +18,7 @@
 - Cintas Para Clips
 - Foto repisa
 
--> Pechugas
+
 -> Queso en fetas
 -> Una porcion de pizza que sobro de la que hicimos con la pre-pizza
 -> Pava naranja
