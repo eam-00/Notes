@@ -27,11 +27,6 @@
 
 **JUE**:
 ```
-
-
-
-
-
 -> Set De Destornilladores
 -> Madera
 
