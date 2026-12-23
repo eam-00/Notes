@@ -23,7 +23,7 @@
 - Foto repisa
 
 
--> Queso en fetas
+
 
 -> Pava naranja
     -> Guardar maderas
