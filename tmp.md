@@ -12,7 +12,6 @@
 - Cintas Para Clips
 - Foto repisa
 
-
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
