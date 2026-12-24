@@ -21,7 +21,6 @@
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
-- Batt:
 ```
 
 
