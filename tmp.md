@@ -13,7 +13,6 @@
 - Foto repisa
 
 
-
     -> Guardar maderas
     -> Camara bicicleta
     -> Bolsas de compras
