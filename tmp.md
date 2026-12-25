@@ -23,7 +23,7 @@
 **JUE**:
 ```
 -> Set De Destornilladores
--> Boleta paga de Electricidad De La Costa
+
 -> Madera
 -> Leches
 -> Turrones
