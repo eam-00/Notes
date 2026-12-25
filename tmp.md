@@ -24,7 +24,7 @@ DOM:
 ```
 -> Set De Destornilladores
 
--> Madera
+
 -> Leches
 -> Turrones
 -> Papel para quemar
