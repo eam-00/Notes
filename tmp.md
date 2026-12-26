@@ -20,25 +20,6 @@
 **DOM**:
 ```
 -> Set De Destornilladores
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ```
 
 **Semana Par**:
