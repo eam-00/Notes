@@ -24,6 +24,7 @@
 
 **DOM**:
 ```
+- Basura OUT [!!!]
 -> Set De Destornilladores
 ```
 **LUN**:
