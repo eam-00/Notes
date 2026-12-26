@@ -35,7 +35,7 @@ M:
 ```
 **LUN**:
 ```
-- PF
+- PFs
 ```
 
 **Semana Par**:
