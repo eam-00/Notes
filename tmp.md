@@ -23,6 +23,7 @@
 
 M:
   - Tuenti
+  - WhatsApp Web
 ```
 
 **DOM**:
