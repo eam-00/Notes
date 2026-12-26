@@ -31,7 +31,7 @@ M:
 - Basura OUT [!!!]
 -> Set De Destornilladores
 -> 1/4 Jamon
-- 1/4 Queso
+-> 1/4 Queso
 - 1/4 Muzarella
 ```
 **LUN**:
