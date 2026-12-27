@@ -37,6 +37,7 @@
 ```
 - Batt:
        - KN
+       - S8
 ```
 **Semana Par**:
 ```
