@@ -29,6 +29,8 @@ M:
 **DOM**:
 ```
 - Basura OUT [!!!]
+- Print:
+
 -> Set De Destornilladores
 -> 1/4 Jamon
 -> 1/4 Queso
