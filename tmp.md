@@ -19,7 +19,7 @@
 
 **DOM**:
 ```
-- Basura OUT [!!!]
+
 - Print:
         - Edenor
 -> Set De Destornilladores
