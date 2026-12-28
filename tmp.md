@@ -42,6 +42,7 @@
 **MIE**:
 ```
 - Salamin Picado Fino
+- Aceitunas Negras
 ```
 **Semana Par**:
 ```
