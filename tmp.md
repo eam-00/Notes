@@ -14,10 +14,6 @@
     -> Camara bicicleta
     -> Bolsas de compras
 ```
-
-
-
-
 **LUN**:
 ```
 - PFs
