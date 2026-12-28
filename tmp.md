@@ -24,7 +24,7 @@
 -> Set De Destornilladores
 
 
--> 1/4 Muzarella
+
 -> Panceta
 -> Miel
 ```
