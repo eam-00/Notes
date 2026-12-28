@@ -43,6 +43,7 @@
 ```
 - Salamin Picado Fino
 - Aceitunas Negras
+- Queso
 ```
 **Semana Par**:
 ```
