@@ -15,10 +15,7 @@
     -> Bolsas de compras
 ```
 **LUN**:
-```
 
-
-```
 **MAR**:
 ```
 - Print:
