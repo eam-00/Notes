@@ -14,7 +14,7 @@
     -> Camara bicicleta
     -> Bolsas de compras
 ```
-**LUN**:
+
 
 **MAR**:
 ```
