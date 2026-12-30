@@ -23,14 +23,12 @@
 
 
 
-- Batt:
-
-
-       - S8
 ```
 **MIE**:
 ```
 - CV
+- Batt:
+       - S8
 
 - Salamin Picado Fino
 - Aceitunas Negras
