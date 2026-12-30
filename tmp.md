@@ -20,9 +20,7 @@
 ```
 
 
--> Milanesas
--> Lechuga
--> Queso En Fetas
+
 - CV
 
 - Batt:
