@@ -26,6 +26,7 @@
 ```
 **MIE**:
 ```
+- Pinto
 - CV
 - Batt:
        - S8
