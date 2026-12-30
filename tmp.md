@@ -24,7 +24,7 @@
 -> Lechuga
 -> Queso En Fetas
 - CV
-- TRRTs
+
 - Batt:
        - KN
        - KV
