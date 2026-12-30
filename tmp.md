@@ -14,16 +14,6 @@
     -> Camara bicicleta
     -> Bolsas de compras
 ```
-
-
-**MAR**:
-```
-
-
-
-
-
-```
 **MIE**:
 ```
 - Pinto
