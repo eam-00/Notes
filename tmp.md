@@ -34,6 +34,7 @@
 - Salamin Picado Fino
 - Aceitunas Negras
 - Queso
+- Mantecol
 
 - Provoletas
 
