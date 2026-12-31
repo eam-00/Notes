@@ -42,7 +42,7 @@
 - Apagar:
          - x220i
          - m1330
-         - Motorola Moto G4 Plpus
+         - Motorola Moto G4 Plus
 
 -> Set De Destornilladores
 -> Almohadon
