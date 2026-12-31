@@ -549,7 +549,7 @@ sudo apt remove firefox-esr* libreoffice-l0n-* libreoffice-help
 
 Carre:
 -----
-Bolsitas | | |  | |  |  |  |  Jabon Liquido | 
+Bolsitas | Desodorantes | |  | |  |  |  |  Jabon Liquido | 
 
 
 
