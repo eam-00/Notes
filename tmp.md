@@ -37,6 +37,7 @@
 **JUE**:
 ```
 - M:
+    - Tierra
 
 - Apagar:
          - x220i
