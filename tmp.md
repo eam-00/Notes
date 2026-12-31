@@ -23,7 +23,9 @@
 
 - Salamin Picado Fino
 - Aceitunas Negras
-- Queso PorSalut
+- 1 Queso PorSalut
+- 2 Provoletas
+- 2 Provoleteras
 - 2 Mantecoles
 - 3 Leches Larga Vida
 
