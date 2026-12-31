@@ -24,7 +24,7 @@
 - Salamin Picado Fino
 - Aceitunas Negras
 - Queso PorSalut
-- Mantecol
+- 2 Mantecoles
 - Provoletas
 
 
