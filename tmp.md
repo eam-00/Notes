@@ -38,6 +38,7 @@
 ```
 - Apagar:
          - x220i
+         - m1330
 
 -> Set De Destornilladores
 -> Almohadon
