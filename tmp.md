@@ -549,7 +549,7 @@ sudo apt remove firefox-esr* libreoffice-l0n-* libreoffice-help
 
 Carre:
 -----
-Bolsitas | | | Leches | | Dentifrico | Cheddar |  |  Jabon Liquido | 
+Bolsitas | | | Leches | | Dentifrico |  |  |  Jabon Liquido | 
 
 
 
