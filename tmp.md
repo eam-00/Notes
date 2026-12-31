@@ -22,7 +22,7 @@
        - S8
 
 - Salamin Picado Fino
-- Aceitunas Negras
+- 1 Paquete de Aceitunas Negras
 - 1 Queso PorSalut
 - 2 Provoletas
 - 2 Provoleteras
