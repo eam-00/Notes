@@ -21,7 +21,7 @@
 - Batt:
        - S8
 
-- Salamin Picado Fino
+- 1 Salamin Picado Fino
 - 1 Paquete de Aceitunas Negras
 - 1 Queso PorSalut
 - 2 Provoletas
