@@ -37,6 +37,7 @@
 **JUE**:
 ```
 - Apagar:
+         - x220i
 
 -> Set De Destornilladores
 -> Almohadon
