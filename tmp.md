@@ -16,10 +16,7 @@
 ```
 **MIE**:
 ```
-- Pinto
 
-- Batt:
-       - S8
 
 - 1 Salamin Picado Fino
 - 1 Paquete de Aceitunas Negras
