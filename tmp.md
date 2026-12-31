@@ -36,6 +36,8 @@
 ```
 **JUE**:
 ```
+- Apagar:
+
 -> Set De Destornilladores
 -> Almohadon
 -> Proto-cajones blancos
