@@ -29,7 +29,7 @@
 
 
 
--- Brotes De Soja
+
 ```
 **JUE**:
 ```
