@@ -38,7 +38,7 @@
 
 
 
-         - m1330
+
          - Motorola Moto G4 Plus
 
 -> Set De Destornilladores
