@@ -34,7 +34,7 @@
 **JUE**:
 ```
 - M:
-    - Tierra
+
     - AySA
 - Apagar:
          - x220i
