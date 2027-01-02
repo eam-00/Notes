@@ -43,7 +43,7 @@
 
 -> Set De Destornilladores
 
--> Proto-cajones blancos
+
 
 **LUN**:
 ```
