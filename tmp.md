@@ -16,7 +16,7 @@
 ```
 
 ```
-- 1 Salamin Picado Fino
+
 
 - 1 Queso PorSalut
 - 2 Provoletas
