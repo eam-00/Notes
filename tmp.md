@@ -16,7 +16,6 @@
 ```
 
 ```
-
 - 1 Salamin Picado Fino
 - 1 Paquete de Aceitunas Negras
 - 1 Queso PorSalut
