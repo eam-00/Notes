@@ -42,7 +42,7 @@
          - Motorola Moto G4 Plus
 
 -> Set De Destornilladores
--> Almohadon
+
 -> Proto-cajones blancos
 
 **LUN**:
